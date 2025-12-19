@@ -1,0 +1,319 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+.qidirish{
+    background-color: transparent;
+    position: relative;
+    display: flex;
+    gap: -20px;
+}
+.qidirmoq{
+    width: 1350px;
+    height: 50px;
+    padding: 10px 10px 10px 40px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.lupa{
+    position: absolute;
+    height: 36px;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    opacity: 0.6;
+    pointer-events: none;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.headertepa{
+    display: flex;
+    gap:36px;
+
+}
+.akkaunt{
+    display: flex;
+    gap: 31px;
+    margin-left:280px;
+}
+.ongtepa{
+    display: flex;
+}
+.general{
+    width: 100%;
+    height: 31px;
+}
+.hero-section {    
+    display: flex;
+    margin-left:60px ;
+    align-items: center;
+    gap: 20px;
+    margin-top: 23px;
+    margin-bottom: 21px;
+}
+.strelka {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+.katalog{
+    display: flex;
+    background-color: rgb(86, 41, 231);
+    padding: 13px 40px;
+    border-radius: 5px;
+    gap: 18px;
+}
+.katalog h2 {
+    color: white;
+}
+.ofis{
+    margin-left: 29.5px;
+    margin-top: 23px;
+}
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.gradient{
+    background-image: url(Rectangle.svg); 
+    margin-top: 40px;
+    
+    height: 539px;
+}
+.fa-solid fa-arrow-left
+.logo {
+    background-color: red ;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.hero-image {
+    text-align: right;
+    
+    z-index: 1;
+}
+
+
+.hero-image img {
+    max-width: 297px;
+    height: 464px;
+    position: absolute;
+    left: 50%;
+    translate: -50%;
+    bottom: 249px;
+    
+}
+
+.new-energy {
+    position: absolute;
+    top: 111;
+    right: 110px;
+    font-size: 75px;
+    font-weight: bold;
+    color: white;
+}
+.whatsapp{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid rgb(32, 177, 32);
+    gap: 15px;
+    opacity: 1;
+    color: rgb(32, 177, 32);
+    height: 52px;
+}
+.primary-btn{
+    margin-top: 745px;
+    height: 52px;
+}
+.ucincitugma{
+    height: 52px;
+    color: blue;
+    border: 2px solid blue;
+    background-color: white;
+}
+.tugmayozuv{
+    color: rgb(32, 177, 32);
+}
+
+
+.services-section {
+    padding: 40px 0;
+    z-index:-1;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    z-index: -1;
+}
+
+.service-block {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 0px;
+    z-index: 2;
+}
+.service-block main{
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 2px solid green;
+}
+.service-block .number {
+    font-size: 36px;
+    font-weight: bold;
+    color: gray;
+    opacity: 0.5;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.service-block h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.service-block button {
+    background-color: #f0f0f0;
+
+    width: 100%;
+    margin-top: 10px;
+    gap: 18px;
+}
+
+.service-block:nth-child(2) button { 
+    border: 2px solid blue;
+    color: blue;
+}
+
+
+
+.promo-section {
+    padding: 40px 0;
+}
+
+.promo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.promo-block {
+    color: white;
+    padding: 40px;
+    border-radius: 8px;
+    min-height: 250px;
+    position: relative;
+    overflow: hidden;
+}
+
+.promo-wipers {
+    background-image: url('chetka.png'); 
+    background-size: cover;
+}
+.Vector{
+    margin-left: 0px;
+}
+.promo-dot4 {
+    background-image: url('rosdot.png'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.promo-dot4 h3 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+@media (max-width: 768px) {
+    .services-grid,
+    .promo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .new-energy {
+        right: 0;
+        top: 0;
+        position: relative;
+        display: block;
+        margin-top: 10px;
+    }
+}
+.footer{
+    display: flex;
+    margin-bottom: 21px;
+    gap: 15px;
+    flex-direction: column;
+    padding: 20px 40px;
+}
+.footer-menu{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+.footer-menu a{
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+}
+.tarmoq{
+  display: flex;
+  justify-content: center; 
+  gap: 10px;
+}
+
+.tarmoq img {
+  width: 30px;
+  height: 30px;
+}
